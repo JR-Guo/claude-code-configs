@@ -11,6 +11,22 @@ Practical, battle-tested Claude Code configurations for different workflows.
 
 Stop clicking "approve" 1000 times a day. Configure once, code in peace.
 
+### Interactive Setup (Recommended)
+
+Build your own config by approving rules one-by-one:
+
+```bash
+git clone https://github.com/JR-Guo/claude-code-configs.git
+cd claude-code-configs
+./setup.sh
+```
+
+The script will ask you for each rule whether to:
+- **allow** - Auto-approve
+- **ask** - Require confirmation
+- **deny** - Block completely
+- **skip** - Don't include
+
 ### Quick Start
 
 ```bash
@@ -93,6 +109,22 @@ See [hooks/](./hooks/) for examples.
 实用的 Claude Code 权限配置预设，告别重复点击 "approve"。
 
 配置一次，安心编码。
+
+### 交互式配置（推荐）
+
+逐条选择规则，生成你自己的配置：
+
+```bash
+git clone https://github.com/JR-Guo/claude-code-configs.git
+cd claude-code-configs
+./setup.sh
+```
+
+脚本会逐条询问你每个规则的处理方式：
+- **allow** - 自动通过
+- **ask** - 需要确认
+- **deny** - 完全禁止
+- **skip** - 不包含
 
 ### 快速开始
 
