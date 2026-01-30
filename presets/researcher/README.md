@@ -1,43 +1,96 @@
 # Researcher Preset
 
-Optimized for ML/AI research workflows.
+Comprehensive configuration for ML/AI research workflows.
 
 ## What's Allowed
 
-### Web Access
-- arXiv, Papers With Code, OpenReview
-- HuggingFace, PyTorch, TensorFlow docs
-- GitHub, StackOverflow
-- Web search
+### Academic Sites
+- **Papers**: arXiv, OpenReview, Semantic Scholar, Google Scholar, Papers With Code
+- **Conferences**: NeurIPS, ICML, ICLR, CVPR, ACL, AAAI, IJCAI, KDD, ECML
+- **Journals**: JMLR, ACL Anthology
 
-### Python Ecosystem
-- python, pip, uv, conda
-- jupyter notebooks
-- pytest
+### ML Framework Docs
+- **Core**: PyTorch, TensorFlow, JAX, Flax, Optax, Keras
+- **Training**: Lightning, DeepSpeed, Ray
+- **Serving**: vLLM
 
-### Data & GPU
-- wget, curl (download datasets)
-- tar, unzip (extract)
-- nvidia-smi, gpustat (GPU monitoring)
-- htop, ps, free, df (system monitoring)
+### Experiment Tracking
+- W&B (Weights & Biases)
+- MLflow
+- Comet ML
+- Neptune.ai
+- TensorBoard
+
+### Data Science
+- NumPy, Pandas, SciPy, Scikit-learn
+- Matplotlib, Seaborn, Plotly
+- Streamlit, Gradio
+
+### Community
+- GitHub, Stack Overflow
+- PyTorch Discuss, HuggingFace Discuss
+- Kaggle
+
+### Python Tools
+- **Package managers**: pip, uv, conda, mamba, poetry, pdm
+- **Notebooks**: jupyter, ipython
+- **Testing**: pytest
+- **Module execution**: `python -m`
+
+### Training Commands
+- `torchrun` - Distributed PyTorch
+- `accelerate` - HuggingFace Accelerate
+- `deepspeed` - DeepSpeed launcher
+- `lightning` - PyTorch Lightning CLI
+- `wandb`, `mlflow` - Experiment tracking
+- `tensorboard` - Visualization
+- `ray` - Distributed computing
+
+### Data Download
+- `huggingface-cli` - HuggingFace Hub
+- `transformers-cli`, `datasets-cli`
+- `kaggle` - Kaggle datasets
+- `gdown` - Google Drive
+- `zenodo_get` - Zenodo datasets
+
+### Cloud Storage
+- `aws s3 cp/sync/ls` - AWS S3
+- `gsutil` - Google Cloud Storage
+- `gcloud storage`
+- `azcopy` - Azure
 
 ### Git
 - All read operations
-- clone, pull, add, commit
+- clone, pull, fetch, add, commit
+- branch, checkout, stash
+- `git lfs` - Large file storage
+
+### System Monitoring
+- `nvidia-smi`, `gpustat`, `nvtop` - GPU
+- `htop`, `top`, `ps` - Processes
+- `free`, `df`, `du` - Memory/disk
+- `watch` - Continuous monitoring
+
+### File Operations
+- All standard utils (ls, cat, head, tail, etc.)
+- Archive handling (tar, zip, gzip, xz, 7z)
+- Text processing (awk, sed, grep, jq, yq)
+- Process management (nohup, screen, tmux, kill)
 
 ## What Requires Confirmation
 
 - `sudo`
-- `git push`
-- `rm -rf`
-- Reading credentials/secrets
+- `git push` (all variants)
+- `rm -rf`, `rm -r`
+- `aws s3 rm`, `gsutil rm` (cloud deletion)
+- Reading credentials (~/.aws, ~/.kaggle, ~/.huggingface, .env, etc.)
 
-## Use Cases
+## What's Blocked
 
-- Running experiments
-- Paper implementation
-- Dataset preparation
-- Model training
+- `rm -rf /`
+- `dd` to disk devices
+- `mkfs` (format disk)
+- Fork bombs
 
 ## Usage
 
