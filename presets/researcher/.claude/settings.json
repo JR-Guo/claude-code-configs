@@ -1,0 +1,80 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(**)",
+      "Grep(**)",
+      "Glob(**)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:arxiv.org)",
+      "WebFetch(domain:paperswithcode.com)",
+      "WebFetch(domain:huggingface.co)",
+      "WebFetch(domain:openreview.net)",
+      "WebFetch(domain:proceedings.neurips.cc)",
+      "WebFetch(domain:proceedings.mlr.press)",
+      "WebFetch(domain:aclanthology.org)",
+      "WebFetch(domain:pytorch.org)",
+      "WebFetch(domain:tensorflow.org)",
+      "WebFetch(domain:docs.python.org)",
+      "WebFetch(domain:numpy.org)",
+      "WebFetch(domain:pandas.pydata.org)",
+      "WebFetch(domain:scikit-learn.org)",
+      "WebFetch(domain:stackoverflow.com)",
+
+      "Bash(python:*)",
+      "Bash(python3:*)",
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(pip show:*)",
+      "Bash(pip list:*)",
+      "Bash(uv:*)",
+      "Bash(conda:*)",
+      "Bash(jupyter:*)",
+      "Bash(pytest:*)",
+
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git clone:*)",
+      "Bash(git pull:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+
+      "Bash(nvidia-smi:*)",
+      "Bash(gpustat:*)",
+      "Bash(htop:*)",
+      "Bash(top:*)",
+      "Bash(ps:*)",
+      "Bash(free:*)",
+      "Bash(df:*)",
+
+      "Bash(wget:*)",
+      "Bash(curl:*)",
+      "Bash(tar:*)",
+      "Bash(unzip:*)",
+
+      "Bash(ls:*)",
+      "Bash(pwd:*)",
+      "Bash(cat:*)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(wc:*)",
+      "Bash(tree:*)"
+    ],
+    "deny": [
+      "Bash(rm -rf /:*)",
+      "Bash(rm -fr /:*)"
+    ],
+    "ask": [
+      "Bash(sudo:*)",
+      "Bash(git push:*)",
+      "Bash(rm -rf:*)",
+      "Bash(rm -r:*)",
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(**/*credential*)",
+      "Read(**/*secret*)",
+      "Read(**/*.key)"
+    ]
+  }
+}

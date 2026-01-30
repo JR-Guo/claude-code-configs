@@ -1,0 +1,102 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./src/**)",
+      "Read(./lib/**)",
+      "Read(./app/**)",
+      "Read(./components/**)",
+      "Read(./pages/**)",
+      "Read(./tests/**)",
+      "Read(./test/**)",
+      "Read(./__tests__/**)",
+      "Read(./docs/**)",
+      "Read(./scripts/**)",
+      "Read(./config/**)",
+      "Read(./public/**)",
+      "Read(./assets/**)",
+      "Read(./README*)",
+      "Read(./package.json)",
+      "Read(./tsconfig.json)",
+      "Read(./pyproject.toml)",
+      "Read(./Cargo.toml)",
+      "Read(./go.mod)",
+      "Read(./Makefile)",
+      "Read(./Dockerfile)",
+      "Read(./docker-compose.yml)",
+      "Read(./.gitignore)",
+
+      "Grep(./src/**)",
+      "Grep(./lib/**)",
+      "Grep(./app/**)",
+      "Grep(./tests/**)",
+      "Glob(./src/**)",
+      "Glob(./lib/**)",
+      "Glob(./app/**)",
+      "Glob(./tests/**)",
+
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(ls:*)",
+      "Bash(pwd:*)",
+      "Bash(tree:*)"
+    ],
+    "deny": [
+      "Read(.env*)",
+      "Read(**/.env*)",
+      "Read(~/**)",
+      "Read(/etc/**)",
+      "Read(/var/**)",
+      "Read(**/*secret*)",
+      "Read(**/*credential*)",
+      "Read(**/*password*)",
+      "Read(**/*.pem)",
+      "Read(**/*.key)",
+      "Read(**/*.p12)",
+      "Read(**/*.pfx)",
+
+      "Write(.env*)",
+      "Write(**/.env*)",
+      "Write(~/**)",
+
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "Bash(nc:*)",
+      "Bash(netcat:*)",
+      "Bash(ssh:*)",
+      "Bash(scp:*)",
+      "Bash(rsync:*)",
+      "Bash(ftp:*)",
+      "Bash(sftp:*)",
+
+      "Bash(sudo:*)",
+      "Bash(su:*)",
+      "Bash(chmod:*)",
+      "Bash(chown:*)",
+      "Bash(rm -rf:*)",
+      "Bash(rm -r:*)",
+      "Bash(dd:*)",
+      "Bash(mkfs:*)",
+
+      "Bash(eval:*)",
+      "Bash(exec:*)",
+      "Bash(source:*)",
+      "Bash(. :*)",
+
+      "Bash(git push:*)",
+      "Bash(git remote:*)",
+      "Bash(npm publish:*)",
+
+      "WebFetch",
+      "WebSearch"
+    ],
+    "ask": [
+      "Edit(**)",
+      "Write(**)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(npm install:*)",
+      "Bash(pip install:*)"
+    ]
+  }
+}
